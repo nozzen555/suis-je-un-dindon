@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Suis-je un dindon ?",
+  "short_name": "Dindon ?",
+  "description": "Est-ce que tu paies trop cher ? Vois dans quel supermarché ton panier coûte le moins cher en Israël, promos comprises.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#f5f5f7",
+  "lang": "fr",
+  "categories": ["shopping"],
+  "icons": [
+    {"src": "icone-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
